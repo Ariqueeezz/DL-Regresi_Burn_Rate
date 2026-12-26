@@ -1,0 +1,19 @@
+{
+    "random_state": 42,
+    "target": "Burn Rate",
+    "selected_mlp": "E1 - Initial",
+    "selection_metric": "Validation RMSE",
+    "test_samples": 3244,
+    "final_metrics": {
+        "Decision Tree": {
+            "MAE": 0.05336926741717215,
+            "RMSE": 0.06838644571569781,
+            "R2": 0.876798573288243
+        },
+        "MLP": {
+            "MAE": 0.0470610255036967,
+            "RMSE": 0.06054680143094126,
+            "R2": 0.903426475292255
+        }
+    }
+}
